@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+qdrant_storage/
+.DS_Store
+# NOTE: data/pdfs/*.pdf are intentionally COMMITTED (~19 MB) so the repo is
+# runnable straight from a clone. Do not add them here.
+RUNBOOK.md

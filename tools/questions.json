@@ -1,0 +1,62 @@
+[
+  {
+    "question": "In the case about rapacious iron ore and manganese ore mining in Odisha, the CEC recommended compensation at 30% of the notional value of the mineral produced; what rate of compensation did the Court actually accept, and from which year onwards?",
+    "expect_doc": "08_Common_Cause_vs_Union_of_India_and_Ors_p1242-p1295.pdf",
+    "expect_pages": [38, 39, 45, 46],
+    "note": "Court accepted 100% of the price of the mineral from 2000-2001. Name-similar to docs 06 and 07; neither concerns mining, and '100%', '30%', '2000-2001' are absent from this document's own headnote (pages 1-5)."
+  },
+  {
+    "question": "In the public interest litigation seeking directions on road safety and licensing of drivers under the Motor Vehicles Act, which author's book on judicial activism did the Court rely on, and which earlier seven-Judge Bench decision had referred to that book with approval?",
+    "expect_doc": "07_Common_Cause_vs_Union_of_India_and_Ors_p1221-p1241.pdf",
+    "expect_pages": [8, 9, 10],
+    "note": "Prof. S.P. Sathe, 'Judicial Activism in India - Transgressing Borders and Enforcing Limits', approved in P. Ramachandra Rao. Reasoning, not headnote. Docs 06 and 08 concern euthanasia and mining respectively."
+  },
+  {
+    "question": "In Justice K.S. Puttaswamy vs Union of India on the right to privacy, which two earlier decisions were held to stand overruled to the extent that they indicated privacy is not a right guaranteed by the Constitution?",
+    "expect_doc": "23_Justice_K_S_Puttaswamy_Retd_and_Anr_vs_Union_of_India_and_Ors_p2455-p2726.pdf",
+    "expect_pages": [143, 154, 171, 219],
+    "note": "M.P. Sharma and the majority in Kharak Singh. Names the case even though the name is ambiguous with doc 24, so retrieval must separate the pair on subject matter alone."
+  },
+  {
+    "question": "Which phrase in the main provision of Section 57 of the Aadhaar Act was struck down as unconstitutional and void, and what was the Court's reason for holding that Section 57 itself is not a law?",
+    "expect_doc": "24_Justice_K_S_Puttaswamy_Retd_Anr_vs_Union_of_India_Ors_p2727-p3407.pdf",
+    "expect_pages": [611, 660],
+    "note": "'or any contract to this effect'. The Aadhaar Act is adjudicated only here, not in doc 23; 'Section 57' is absent from this document's headnote."
+  },
+  {
+    "question": "In CCI vs Bharti Airtel Limited, which senior advocate appeared on behalf of the COAI, and what did the respondents submit about whether TRAI or the CCI should determine the jurisdictional facts in the first place?",
+    "expect_doc": "09_CCI_vs_Bharti_Airtel_Limited_and_Ors_p1296-p1359.pdf",
+    "expect_pages": [28],
+    "note": "P. Chidambaram for COAI; respondents submitted TRAI must determine the jurisdictional facts first. Counsel's arguments, which no headnote records. Name-similar to doc 14 via 'CCI'."
+  },
+  {
+    "question": "Under Section 27(b) of the Competition Act, should the penalty for a cartel be calculated on the total turnover of a multi-product company or on the relevant turnover of the product in question?",
+    "expect_doc": "14_Excel_Crop_Care_Limited_vs_CCI_and_Another_p1622-p1671.pdf",
+    "expect_pages": [32, 33],
+    "note": "Relevant turnover, i.e. turnover of the product in question. Reasoning step. Name-similar to doc 09 via 'CCI'."
+  },
+  {
+    "question": "In Kihoto Hollohan vs Zachillhu, why did Paragraph 7 of the Tenth Schedule attract the proviso to Article 368(2), and what was the consequence of the absence of ratification by the States?",
+    "expect_doc": "27_Kihoto_Hollohan_vs_Zachillhu_and_Others_p3446-p3507.pdf",
+    "expect_pages": [21, 22, 23],
+    "note": "Paragraph 7 changed the effect of Articles 136, 226 and 227, so ratification was necessary."
+  },
+  {
+    "question": "Which provision of the Code of Criminal Procedure was declared unconstitutional as a consequence of the Court holding that the offence of adultery under Section 497 of the Indian Penal Code is unconstitutional?",
+    "expect_doc": "22_Joseph_Shine_vs_Union_of_India_p2346-p2454.pdf",
+    "expect_pages": [30],
+    "note": "Section 198 CrPC, the procedure for filing a complaint for adultery."
+  },
+  {
+    "question": "In D.K. Basu vs State of West Bengal, what must a memo of arrest contain, who must attest it, and who must counter-sign it?",
+    "expect_doc": "11_D_K_Basu_vs_State_of_West_Bengal_p1490-p1509.pdf",
+    "expect_pages": [13, 14],
+    "note": "Attested by at least one witness (family member or respectable person of the locality), counter-signed by the arrestee, containing time and date of arrest."
+  },
+  {
+    "question": "In Indore Development Authority vs Manoharlal, which earlier decision on the lapsing of land acquisition proceedings under Section 24(2) was expressly overruled, along with the decisions that had followed it?",
+    "expect_doc": "17_Indore_Development_Authority_vs_Manoharlal_p1701-p1876.pdf",
+    "expect_pages": [171],
+    "note": "Pune Municipal Corporation, and Shree Balaji Nagar Residential Association. Name-similar to doc 25 (Delhi Development Authority)."
+  }
+]
